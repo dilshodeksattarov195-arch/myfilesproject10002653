@@ -1,0 +1,12 @@
+{
+    "meta": {
+        "module": "uploaderdecrypt",
+        "uuid": 21887250,
+        "checksum": "pqscgp"
+    },
+    "settings": {
+        "retries": 4,
+        "enabled": true,
+        "mode": "debug"
+    }
+}
